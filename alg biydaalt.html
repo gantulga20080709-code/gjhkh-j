@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Динозаврын Тоглоом</title>
+<style>
+  body { background: #1e272e;
+         color: white; 
+         font-family: Arial; 
+         text-align: center; 
+         padding-top: 40px; 
+        }
+  .box { 
+         width: 550px; 
+         height: 220px; 
+         margin: 20px auto; 
+         border: 4px solid #ffa801; 
+         background: #485460; 
+         position: relative; 
+         overflow: hidden; 
+         border-radius: 10px; 
+        }
+  .saad { 
+         font-size: 55px; 
+         text-decoration: none; 
+         display: inline-block; 
+         margin-top: 135px; 
+        }
+  .win { 
+         display: none; 
+         position: absolute; 
+         top: 0; 
+         left: 0; 
+         width: 100%; 
+         height: 100%; 
+         background: #05c46b; 
+         padding-top: 45px; 
+         box-sizing: border-box; 
+         color: white;}
+  #hojil:target { 
+         display: block; 
+         }
+  .btn { 
+    display: inline-block; 
+    margin-top: 15px; 
+    padding: 10px 20px; 
+    background: white; 
+    color: #05c46b; 
+    text-decoration: none; 
+    font-weight: bold; 
+    border-radius: 5px; 
+    }
+</style>
+</head>
+<body>
+
+  <h1>[]-ИЙГ УСТГААРАЙ!</h1>
+  <p>[] дээр хулганаараа дарж устгаарай!</p>
+
+  <div class="box">
+
+    <marquee scrollamount="14" direction="left">
+      <a href="#hojil" class="saad">[]</a>
+    </marquee>
+
+    <div id="hojil" class="win">
+      <h2>🎉 БАЯР ХҮРГЭЕ!</h2>
+      <p>[]-ийг амжилттай устгалаа.</p>
+      <a href="#" class="btn"> Дахин тоглох</a>
+    </div>
+  </div>
+</body>
+</html>
